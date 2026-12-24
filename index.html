@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>Merry Christmas 오로라 카드</title>
+<meta name="claude:search" content="오로라와 달이 뜬 겨울밤 배경에 3D 스노글로브가 있는 크리스마스 카드. 영어 제목과 짧은 한국어 인사. 유리구슬 안에 불 켜진 트리와 집, 눈사람이 있고 산타 썰매가 주위를 돈다. 손가락으로 돌려 보고, 별 버튼을 누르면 트리와 집에 불이 들어오고 불꽃놀이가 터지고 오르골 캐럴이 흐른다. 모바일 연하장.">
+<meta property="og:title" content="Merry Christmas 🎄"><meta property="og:description" content="소리를 켜고 별을 눌러 보세요"><meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Great+Vibes&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:linear-gradient(#071a3a,#1c5a78);color:#fff8ef;font:700 18px/1.7 "Gowun Batang",AppleMyungjo,serif;text-align:center;word-break:keep-all;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+main{position:relative;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,6vh,60px) 16px clamp(20px,5vh,48px);pointer-events:none;text-shadow:0 2px 14px #04122a}
+h1{margin:0;font:400 clamp(44px,14.5vw,92px)/1.2 "Great Vibes","Snell Roundhand",cursive;white-space:nowrap}
+h1 span{display:inline-block;animation:d 1s cubic-bezier(.3,1.5,.5,1) backwards}
+p{margin:0}.f{font-size:24px}
+#sw{pointer-events:auto;cursor:pointer;position:relative;width:68px;height:68px;padding:0;margin:0 0 4px;border:0;background:none;color:#ffd675;-webkit-tap-highlight-color:transparent}
+#sw::before,#sw::after{content:"";position:absolute;inset:6px;border-radius:50%;border:2px solid #ffe7a6;opacity:0;animation:rp 2s ease-out infinite}
+#sw::after{animation-delay:.5s}
+#sw svg{position:absolute;overflow:visible}
+.st{inset:4px;width:60px;height:60px;filter:drop-shadow(0 0 10px #ffc84a);animation:bt 2s ease-in-out infinite}
+.hd{width:34px;height:34px;left:42px;top:40px;animation:tp 2s ease-in-out infinite}
+@keyframes rp{0%,30%{transform:scale(.6);opacity:0}38%{opacity:.9}100%{transform:scale(1.75);opacity:0}}
+@keyframes bt{0%,20%,60%,100%{transform:none}30%{transform:scale(.84)}42%{transform:scale(1.16) rotate(8deg)}}
+@keyframes tp{0%,60%,100%{transform:translate(9px,9px)}30%{transform:translate(-6px,-6px) scale(.92)}}
+#sw[aria-pressed=true]::before,#sw[aria-pressed=true]::after,#sw[aria-pressed=true] .hd{display:none}
+#sw[aria-pressed=true] .st{animation:none;filter:drop-shadow(0 0 16px #ffe08a)}
+button:focus-visible{outline:3px solid #fff;border-radius:16px}
+#snd{pointer-events:auto;cursor:pointer;position:absolute;right:max(14px,env(safe-area-inset-right,0px));bottom:16px;width:44px;height:44px;padding:10px;border:0;border-radius:50%;background:#0a2440b3;color:#fff8ef}
+#snd[hidden]{display:none}#snd svg{display:block;width:24px;height:24px}#snd[aria-pressed=true] .wv,#snd[aria-pressed=false] .mx{display:none}
+main div{animation:d 1s 1.2s backwards}
+@keyframes d{from{opacity:0;transform:translateY(-50px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<main><h1 id="t" lang="en">Merry Christmas</h1><div><button id="sw" type="button" aria-pressed="false" aria-label="트리 불 켜기"><svg class="st" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 5L37.5 21.5L55.500 23.500L42 35.500L46 53.500L30 44L14 53.500L18 35.500L4.500 23.500L22.500 21.500Z" fill="#ffd257" stroke="#ffd257" stroke-width="5" stroke-linejoin="round"/><path d="M30 5L30 32L14 53.500L18 35.500L4.500 23.500L22.500 21.500Z" fill="#ffe99f"/></svg><svg class="hd" viewBox="0 0 34 34" aria-hidden="true"><path d="M9 4a3 3 0 0 1 6 0V14l1-1a2.600 2.600 0 0 1 4.500 1a2.600 2.600 0 0 1 4.500 1.200a2.500 2.500 0 0 1 4 2V23a9 9 0 0 1-9 9H18a9 9 0 0 1-7-3.500L4 20a2.700 2.700 0 0 1 4-3.500l1 1Z" fill="#fff" stroke="#123c58" stroke-width="1.800" stroke-linejoin="round"/></svg></button><p>따뜻하고 행복한 성탄절 보내세요</p><p class="f">김신 드림</p></div><button id="snd" type="button" hidden aria-pressed="false" aria-label="음악 끄기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500V14.500H8L13 19V5L8 9.500Z" fill="currentColor"/><path class="wv" d="M16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/><path class="mx" d="M17 9.500L22 14.500M22 9.500L17 14.500"/></svg></button></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>{
+const h=document.getElementById('t'),w=h.textContent;h.setAttribute('aria-label',w);
+h.innerHTML=[...w].map((c,i)=>c===' '?' ':`<span aria-hidden="true" style="animation-delay:${i*90}ms">${c}</span>`).join('');
+const T=THREE,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,R=Math.random,PI=Math.PI;
+const col=c=>new T.Color(c).convertSRGBToLinear();
+const r=new T.WebGLRenderer({antialias:true});
+r.setPixelRatio(Math.min(devicePixelRatio||1,2));r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.15;
+r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
+r.domElement.setAttribute('role','img');r.domElement.setAttribute('aria-label','트리와 집, 눈사람이 든 3D 스노글로브 주위를 산타 썰매가 도는 모습');
+document.body.prepend(r.domElement);
+const S=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.1,120);
+const tex=(n,f)=>{const c=document.createElement('canvas');c.width=c.height=n;f(c.getContext('2d'),n);const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;return t};
+const sky=(W,H)=>{const c=document.createElement('canvas'),k=Math.min(1,1100/Math.max(W,H));c.width=W*k;c.height=H*k;const x=c.getContext('2d');x.scale(k,k);const c0=c;let q=7;const rn=()=>(q=q*16807%2147483647)/2147483647;
+let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#061530');g.addColorStop(.5,'#0f3a5e');g.addColorStop(.8,'#2b7486');x.fillStyle=g;x.fillRect(0,0,W,H);
+for(let i=0;i<150;i++){x.globalAlpha=.25+rn()*.75;x.fillStyle='#fff';x.beginPath();x.arc(rn()*W,rn()*H*.7,.5+rn()*1.1,0,7);x.fill()}
+x.globalCompositeOperation='lighter';[['80,255,190',.30,.2],['90,190,255',.23,1.9],['210,120,255',.17,3.4]].forEach(([c,y0,ph])=>{for(let i=0;i<c0.width;i++){const X=i/k,u=X/W,y=H*(y0+.06*Math.sin(u*5+ph)+.025*Math.sin(u*13+ph)),h=H*(.2+.05*Math.sin(u*23+ph)+.03*Math.sin(u*51)),a=.24*(.55+.45*Math.sin(u*7+ph*2));const v=x.createLinearGradient(0,y-h,0,y+H*.03);v.addColorStop(0,`rgba(${c},0)`);v.addColorStop(.8,`rgba(${c},${a})`);v.addColorStop(1,`rgba(${c},0)`);x.globalAlpha=1;x.fillStyle=v;x.fillRect(X,y-h,1/k,h+H*.03)}});
+x.globalCompositeOperation='source-over';const m=Math.min(W,H)*.06,mx=W*.84,my=H*.2;g=x.createRadialGradient(mx,my,m*.5,mx,my,m*4);g.addColorStop(0,'rgba(255,245,215,.5)');g.addColorStop(1,'rgba(255,245,215,0)');x.fillStyle=g;x.fillRect(0,0,W,H);x.fillStyle='#fff6dc';x.beginPath();x.arc(mx,my,m,0,7);x.fill();
+const hill=(b,a,f,c)=>{const Y=X=>H*b+H*a*Math.sin(X/W*f+b*20);x.fillStyle=c;x.beginPath();x.moveTo(0,H);for(let X=0;X<=W+4;X+=4)x.lineTo(X,Y(X));x.lineTo(W+4,H);x.fill();return Y};
+const pines=(Y,n,z,c)=>{x.fillStyle=c;for(let i=0;i<n;i++){const X=rn()*W,y=Y(X)+4,h=z*(.6+rn()*.7);for(let j=0;j<3;j++){x.beginPath();x.moveTo(X,y-h+j*h*.22);x.lineTo(X+h*(.14+j*.05),y-h*.52+j*h*.26);x.lineTo(X-h*(.14+j*.05),y-h*.52+j*h*.26);x.fill()}}};
+let Y=hill(.66,.025,5,'#3f8496');pines(Y,60,H*.045,'#266377');Y=hill(.74,.022,4,'#245f78');pines(Y,34,H*.075,'#123f58');hill(.84,.018,3.4,'#123c58');const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.minFilter=T.LinearFilter;t.generateMipmaps=false;if(S.background)S.background.dispose();S.background=t};
+const dot=tex(64,(x)=>{const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'#fff');g.addColorStop(.25,'rgba(255,255,255,.75)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,64,64)});
+// 반사용 환경
+{const e=new T.Scene();e.background=col('#0b2338');
+[['#fff2d8',5,7,3,3],['#5fe0c0',-7,1,2,1.6],['#8fc4ff',-4,5,-6,2.5],['#ffd27a',6,-2,-4,2]].forEach(([c,x,y,z,s])=>{const m=new T.Mesh(new T.SphereGeometry(s,16,12),new T.MeshBasicMaterial({color:col(c).multiplyScalar(5)}));m.position.set(x,y,z);e.add(m)});
+const p=new T.PMREMGenerator(r);S.environment=p.fromScene(e,.03).texture}
+S.add(new T.HemisphereLight(col('#cfe3ff'),col('#24557a'),.5));
+const sun=new T.DirectionalLight(col('#fff0d6'),2.2);sun.position.set(4,7,6);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
+Object.assign(sun.shadow.camera,{left:-4,right:4,top:4,bottom:-4,near:1,far:20});sun.shadow.bias=-.0006;sun.shadow.normalBias=.02;S.add(sun);
+const M=(c,o)=>new T.MeshStandardMaterial(Object.assign({color:col(c),roughness:.7,envMapIntensity:.6},o));
+const add=(p,g,m,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
+const sph=(a,n=20)=>new T.SphereGeometry(a,n,n),box=(a,b,c)=>new T.BoxGeometry(a,b,c),cyl=(a,b,c,n=16)=>new T.CylinderGeometry(a,b,c,n);
+const glow=(p,c,s,x,y,z,o=.8)=>{const g=new T.Sprite(new T.SpriteMaterial({map:dot,color:col(c),blending:T.AdditiveBlending,transparent:true,depthWrite:false,opacity:o}));g.scale.set(s,s,1);g.position.set(x,y,z);p.add(g);return g};
+const snowM=M('#f4f8ff',{roughness:.9}),wood=M('#6b3218',{roughness:.45}),gold=M('#ffc64a',{metalness:1,roughness:.2,envMapIntensity:1.6}),red=M('#d3172f',{roughness:.35}),black=M('#1c1512');
+const G=new T.Group();S.add(G);
+// 받침
+const lathe=(a,m)=>{const o=new T.Mesh(new T.LatheGeometry(a.map(p=>new T.Vector2(...p)),64),m);o.castShadow=o.receiveShadow=true;G.add(o)};
+lathe([[0,-3.35],[2.2,-3.35],[2.25,-3.2],[2.05,-3.05],[1.95,-2.6],[1.8,-2.2],[1.55,-2]],wood);
+const ring=(a,b,y)=>{const o=add(G,new T.TorusGeometry(a,b,12,80),gold,0,y,0);o.rotation.x=PI/2};ring(1.72,.09,-2.05);ring(2.22,.06,-3.12);
+for(let i=0;i<16;i++){const a=i/16*PI*2;add(G,sph(.09,12),gold,Math.cos(a)*2.01,-2.72,Math.sin(a)*2.01)}
+// 눈밭
+const gy=-1.15,gr=2.18;
+const bowl=add(G,new T.SphereGeometry(2.47,48,24,0,PI*2,Math.acos(gy/2.47),PI-Math.acos(gy/2.47)),snowM);bowl.castShadow=false;
+const dome=add(G,new T.SphereGeometry(gr,48,16,0,PI*2,0,PI/2),snowM,0,gy,0);dome.scale.y=.14;dome.castShadow=false;
+const gh=(x,z)=>gy+.14*Math.sqrt(Math.max(0,gr*gr-x*x-z*z));
+// 나무
+const tree=(p,x,z,s,big)=>{const t=new T.Group();t.position.set(x,gh(x,z)-.03,z);t.scale.setScalar(s);p.add(t);
+add(t,cyl(.1,.14,.4),wood,0,.2,0);const n=big?6:4,gm=M('#ffffff',{vertexColors:true,roughness:.85});
+for(let k=0;k<n;k++){const f=k/n,rr=.95*(1-f*.8),hh=.8-.25*f,g=new T.ConeGeometry(rr,hh,64,7,true),q=g.attributes.position,c=[];
+for(let i=0;i<q.count;i++){const X=q.getX(i),Y=q.getY(i),Z=q.getZ(i),d=.5-Y/hh,a=Math.atan2(Z,X),wv=1+.16*d*Math.cos(a*11+k*1.7);q.setXYZ(i,X*wv,Y-.13*d*d*Math.cos(a*11+k*1.7),Z*wv);
+const u=Math.max(0,d-.72)/.28*(.45+.55*Math.sin(a*5+k)),C=col('#0e5c3a').lerp(col('#1f8a58'),d).lerp(col('#ffffff'),Math.max(0,u));c.push(C.r,C.g,C.b)}
+g.setAttribute('color',new T.Float32BufferAttribute(c,3));g.computeVertexNormals();gm.side=T.DoubleSide;add(t,g,gm,0,.6+k*(big?.37:.42),0)}return t};
+const tr=tree(G,0,-.1,1,true),tw=[];
+const LC=['#ffd66b','#ff4a5e','#6fd3ff','#ffffff','#ff9ad0'];
+for(let i=0;i<46;i++){const f=i/46,a=f*PI*2*5.2,y=.42+f*2.15,q=.97*(1-f*.93)+.03,c=LC[i%5];
+add(tr,sph(.032,8),new T.MeshBasicMaterial({color:col(c)}),Math.cos(a)*q,y,Math.sin(a)*q).castShadow=false;tw.push(glow(tr,c,.34,Math.cos(a)*q*1.03,y,Math.sin(a)*q*1.03))}
+['#d3172f','#ffc64a','#2f7fd6','#e9e9f2'].forEach((c,j)=>{const m=M(c,{metalness:.75,roughness:.16,envMapIntensity:1.6});for(let i=0;i<8;i++){const f=(i*4+j)/32,a=(i*4+j)*2.4,q=.99*(1-f*.86);add(tr,sph(.085-.03*f),m,Math.cos(a)*q,.36+f*2,Math.sin(a)*q)}});
+const ss=new T.Shape();for(let i=0;i<10;i++){const a=PI/2+i*PI/5,q=i%2?.12:.28;ss[i?'lineTo':'moveTo'](Math.cos(a)*q,Math.sin(a)*q)}
+const star=add(tr,new T.ExtrudeGeometry(ss,{depth:.05,bevelEnabled:true,bevelSize:.03,bevelThickness:.05,bevelSegments:2}).center(),M('#ffcf4d',{metalness:.7,roughness:.2,emissive:col('#ffae1f'),emissiveIntensity:.9}),0,3.0,0);
+const sg=glow(tr,'#ffcf6a',1.7,0,3.0,0,.7);
+const pl=new T.PointLight(col('#ffbe6a'),1.6,5,2);pl.position.set(.4,1,1.5);G.add(pl);
+tree(G,-1.55,-.75,.5);tree(G,1.5,-.95,.55);tree(G,.75,-1.6,.6);tree(G,-.8,-1.65,.55);
+// 집
+{const H=new T.Group(),x=1.22,z=.5;H.position.set(x,gh(x,z)-.03,z);H.rotation.y=-.45;H.scale.setScalar(.85);G.add(H);
+add(H,box(.8,.6,.7),M('#b5432f'),0,.3,0);
+const s=new T.Shape();s.moveTo(-.56,0);s.lineTo(0,.5);s.lineTo(.56,0);s.closePath();
+add(H,new T.ExtrudeGeometry(s,{depth:.8,bevelEnabled:true,bevelSize:.05,bevelThickness:.05,bevelSegments:4}),snowM,0,.6,-.4);
+add(H,box(.15,.45,.15),M('#7c2a22'),.25,1,-.1);add(H,box(.2,.07,.2),snowM,.25,1.24,-.1);
+add(H,box(.2,.36,.04),M('#1f5a40'),0,.18,.36);
+const lit=new T.MeshBasicMaterial({color:col('#ffd268')});
+[-.26,.26].forEach(a=>{add(H,box(.17,.18,.03),lit,a,.36,.355);add(H,box(.21,.03,.05),snowM,a,.25,.37);add(H,box(.015,.18,.04),wood,a,.36,.36);glow(H,'#ffb84a',.55,a,.36,.42,.5)});
+add(H,box(.03,.18,.2),lit,-.4,.36,0)}
+// 눈사람
+{const B=new T.Group(),x=-1.05,z=.95;B.position.set(x,gh(x,z)-.04,z);B.rotation.y=.35;G.add(B);
+add(B,sph(.27),snowM,0,.23,0);add(B,sph(.2),snowM,0,.6,0);add(B,sph(.15),snowM,0,.87,0);
+const sc=add(B,new T.TorusGeometry(.14,.045,10,24),red,0,.75,0);sc.rotation.x=PI/2;add(B,box(.08,.22,.04),red,.08,.62,.19);
+add(B,cyl(.17,.17,.025),black,0,.98,0);add(B,cyl(.11,.11,.17),black,0,1.07,0);add(B,cyl(.114,.114,.04),red,0,1.01,0);
+const n=add(B,new T.ConeGeometry(.03,.17,10),M('#ff7a1f'),0,.87,.21);n.rotation.x=PI/2;
+[-.055,.055].forEach(a=>add(B,sph(.02,8),black,a,.92,.135));[.5,.6,.68].forEach(y=>add(B,sph(.02,8),black,0,y,.195));
+[-1,1].forEach(a=>{const q=add(B,cyl(.014,.014,.34,6),wood,a*.3,.68,0);q.rotation.z=-a*1})}
+// 선물
+[[-.4,1.15,.3,'#d3172f','#ffc64a',.3],[.05,1.4,.24,'#1f7a55','#fff',-.3],[.45,1.1,.32,'#2f62c4','#ffc64a',.6]].forEach(([x,z,s,a,b,o])=>{const g=new T.Group();g.position.set(x,gh(x,z)+s/2-.03,z);g.rotation.y=o;G.add(g);const m=M(b,{metalness:.4,roughness:.3});
+add(g,box(s,s,s),M(a,{roughness:.35}));add(g,box(s*1.02,s*1.02,s*.2),m);add(g,box(s*.2,s*1.02,s*1.02),m);[-1,1].forEach(k=>{const t=add(g,new T.TorusGeometry(s*.17,s*.05,8,16),m,k*s*.16,s*.62,0);t.rotation.z=k*.6})});
+// 유리
+const glass=new T.Mesh(new T.SphereGeometry(2.5,64,48),new T.MeshPhysicalMaterial({color:0xffffff,transparent:true,opacity:.1,roughness:.02,envMapIntensity:2.2,clearcoat:1,depthWrite:false}));glass.renderOrder=5;S.add(glass);
+const rim=new T.Mesh(new T.SphereGeometry(2.52,64,48),new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:'varying vec3 n,v;void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);v=normalize(-p.xyz);gl_Position=projectionMatrix*p;}',fragmentShader:'varying vec3 n,v;void main(){float f=pow(1.-abs(dot(normalize(n),normalize(v))),3.2);gl_FragColor=vec4(vec3(.75,.88,1.)*f*.85,1.);}'}));rim.renderOrder=6;S.add(rim);
+const night=new T.Mesh(new T.SphereGeometry(2.46,48,32),new T.MeshBasicMaterial({color:col('#0a1f3d'),transparent:true,opacity:.6,side:T.BackSide,depthWrite:false}));night.renderOrder=-1;S.add(night);
+// 썰매
+const O=new T.Group();O.rotation.set(.2,0,.12);S.add(O);const team=new T.Group();O.add(team);
+const place=(g,a,y=0)=>{g.position.set(Math.cos(a)*3.25,y,Math.sin(a)*3.25);g.rotation.y=-a-PI/2};// 로컬 +x가 진행 방향
+const deer=[],br=M('#8a5228');
+for(let i=0;i<3;i++){const d=new T.Group();d.scale.setScalar(.62);const b=add(d,sph(.2),br);b.scale.set(1.5,.85,.75);
+const nk=add(d,cyl(.07,.1,.34),br,.3,.2,0);nk.rotation.z=-.6;const hd=add(d,sph(.11),br,.45,.36,0);hd.scale.set(1.4,.9,.8);
+add(d,sph(.045,10),i?black:new T.MeshBasicMaterial({color:col('#ff2a2a')}),.61,.36,0);if(!i)glow(d,'#ff3030',.6,.63,.36,0);
+[-1,1].forEach(k=>{const a=add(d,cyl(.014,.018,.32,6),gold,.4,.56,k*.09);a.rotation.x=k*.45;const c=add(d,cyl(.012,.012,.17,6),gold,.47,.6,k*.12);c.rotation.z=-.9});
+add(d,sph(.05,8),snowM,-.31,.07,0);d.L=[[.2,.09],[.2,-.09],[-.2,.09],[-.2,-.09]].map(([x,z])=>{const p=new T.Group();p.position.set(x,-.1,z);d.add(p);add(p,cyl(.035,.025,.36,8),br,0,-.17,0);return p});
+O.add(d);deer.push(d)}
+{const s=team;s.scale.setScalar(.72);add(s,box(.75,.24,.44),red,0,0,0);const bk=add(s,box(.1,.44,.44),red,-.38,.17,0);bk.rotation.z=.25;const fr=add(s,box(.08,.28,.44),red,.4,.1,0);fr.rotation.z=-.35;
+[-.2,.2].forEach(z=>{add(s,box(.95,.03,.04),gold,0,-.27,z);[-.25,.25].forEach(x=>add(s,cyl(.015,.015,.16,6),gold,x,-.19,z));const c=add(s,new T.TorusGeometry(.12,.018,8,16,PI),gold,.47,-.15,z);c.rotation.z=-PI/2});
+add(s,sph(.24),M('#8a5a2b'),-.2,.3,0);add(s,sph(.18),red,.14,.24,0);add(s,sph(.11),M('#f2b998'),.16,.48,0);const bd=add(s,sph(.1),snowM,.21,.42,0);bd.scale.set(.8,1,1);
+const ht=add(s,new T.ConeGeometry(.11,.25,16),red,.13,.65,0);ht.rotation.z=.25;const hb=add(s,new T.TorusGeometry(.1,.03,8,20),snowM,.15,.54,0);hb.rotation.x=PI/2;add(s,sph(.04,8),snowM,.09,.78,0)}
+// 입자
+const pts=(n,size,c,o)=>{const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array(n*3),3));const cc=new Float32Array(n*3).fill(1);g.setAttribute('color',new T.BufferAttribute(cc,3));const p=new T.Points(g,new T.PointsMaterial({size,map:dot,color:col(c),vertexColors:true,transparent:true,depthWrite:false,opacity:o,blending:T.AdditiveBlending}));p.frustumCulled=false;S.add(p);return{p:g.attributes.position,c:g.attributes.color}};
+const inn=pts(260,.09,'#ffffff',.95),IN=Array.from({length:260},()=>{let x,y,z;do{x=R()*4.6-2.3;y=R()*3.4-1;z=R()*4.6-2.3}while(x*x+y*y+z*z>5.3);return{x,y,z,a:0,b:0,c:0,v:.12+R()*.2}});
+const out=pts(420,.16,'#ffffff',.85),OU=Array.from({length:420},()=>({x:R()*22-11,y:R()*20-10,z:R()*16-10,v:.4+R()*.7,w:R()*6}));
+const FN=1500,fw=pts(FN,.24,'#ffffff',1),FP=Array.from({length:FN},()=>({l:0,x:0,y:-99,z:0,a:0,b:0,c:0,k:col('#fff')}));let fi=0;
+const FC=['#ffd24d','#ff5470','#6fe0b0','#74c8ff','#ffffff','#ff9ad0'].map(col);
+let vw=4,vh=7;
+const emit=(x,y,z,a,b,c,k,l)=>{const p=FP[fi=(fi+1)%FN];Object.assign(p,{x,y,z,a,b,c,k,l})};
+const boom=()=>{const x=(R()*2-1)*vw*.85,y=vh*(.2+R()*.7),z=-3-R()*3,k=FC[R()*6|0],k2=FC[R()*6|0];for(let i=0;i<130;i++){const u=R()*2-1,a=R()*PI*2,s=(i%3?2.7:1.5)*(.9+R()*.2),q=Math.sqrt(1-u*u);emit(x,y,z,q*Math.cos(a)*s,u*s,q*Math.sin(a)*s,i%3?k:k2,1)}};
+const size=()=>{const W=innerWidth,H=innerHeight,t=Math.tan(17.5*PI/180);r.setSize(W,H,false);cam.aspect=W/H;sky(W,H);const d=Math.max(3.25/(t*W/H),5.2/t);cam.position.set(0,1.6,d);cam.lookAt(0,-.85,0);cam.updateProjectionMatrix();vh=d*t;vw=vh*W/H};size();addEventListener('resize',size);
+// 조작
+let ry=.0,rx=0,vy=0,dn=null,mv=0;const el=r.domElement;
+el.addEventListener('pointerdown',e=>{dn=[e.clientX,e.clientY];mv=0;try{el.setPointerCapture(e.pointerId)}catch(_){}});
+el.addEventListener('pointermove',e=>{if(!dn)return;const a=e.clientX-dn[0],b=e.clientY-dn[1];mv+=Math.abs(a)+Math.abs(b);dn=[e.clientX,e.clientY];vy=a*.008;ry+=vy;rx=Math.max(-.25,Math.min(.6,rx+b*.005));if(calm)frame(0)});
+const up=()=>{if(dn&&mv<8&&!calm){IN.forEach(p=>{p.a=(R()-.5)*7;p.b=R()*5;p.c=(R()-.5)*7});vy=.12;for(let i=0;i<5;i++)setTimeout(boom,i*230)}dn=null};
+el.addEventListener('pointerup',up);el.addEventListener('pointercancel',()=>{dn=null});
+let tm=0,on=false,k=0;const HS=[],BM=[];
+G.traverse(o=>{if(o.isSprite){if(o!==sg&&!tw.includes(o))HS.push(o)}else if(o.isMesh&&o.material.isMeshBasicMaterial&&!BM.some(b=>b.m===o.material))BM.push({m:o.material,c:o.material.color.clone()})});
+// 캐럴: Jingle Bells (J. Pierpont, 1857, 퍼블릭 도메인), 오르골 소리 합성. '음 박자'
+const TUNE=`B4 1 B4 1 B4 2 B4 1 B4 1 B4 2 B4 1 D5 1 G4 1.5 A4 .5 B4 4 C5 1 C5 1 C5 1.5 C5 .5 C5 1 B4 1 B4 1 B4 .5 B4 .5 B4 1 A4 1 A4 1 B4 1 A4 2 D5 2
+B4 1 B4 1 B4 2 B4 1 B4 1 B4 2 B4 1 D5 1 G4 1.5 A4 .5 B4 4 C5 1 C5 1 C5 1.5 C5 .5 C5 1 B4 1 B4 1 B4 .5 B4 .5 D5 1 D5 1 C5 1 A4 1 G4 4
+D4 1 B4 1 A4 1 G4 1 D4 3 D4 .5 D4 .5 D4 1 B4 1 A4 1 G4 1 E4 4 E4 1 C5 1 B4 1 A4 1 F#4 4 D5 1 D5 1 C5 1 A4 1 B4 4
+D4 1 B4 1 A4 1 G4 1 D4 4 D4 1 B4 1 A4 1 G4 1 E4 3 E4 1 E4 1 C5 1 B4 1 A4 1 D5 1 D5 1 D5 1 D5 1 E5 1 D5 1 C5 1 A4 1 G4 2 D5 2`.trim().split(/\s+/);
+const CH='G G G G C G A D G G G G C G D G G G G C C D D G G G G C C D D G'.split(' '),CN={G:[43,59,62],C:[48,60,64],A:[45,61,64],D:[50,57,60]};
+const NT={C:0,D:2,E:4,F:5,G:7,A:9,B:11},midi=n=>12*(+n.slice(-1)+1)+NT[n[0]]+(n[1]==='#'?1:0),EV=[];
+{let b=0;for(let i=0;i<TUNE.length;i+=2){EV.push([b,midi(TUNE[i])+12,.2]);b+=+TUNE[i+1]}CH.forEach((c,i)=>{const [a,d,e]=CN[c];EV.push([i*4,a+12,.13],[i*4+1,d,.06],[i*4+1,e,.06],[i*4+2,a+19,.1],[i*4+3,d,.06],[i*4+3,e,.06]);for(let j=0;j<4;j++)EV.push([i*4+j,0,j%2?.035:.055])});EV.sort((a,b)=>a[0]-b[0])}
+const BT=.33,LEN=CH.length*4;let ac,mg,bus,nz,ei=0,t0=0,tmr=0,mute=false;
+const note=(t,m,v)=>{const g=ac.createGain();g.connect(bus);
+if(!m){const n=ac.createBufferSource(),f=ac.createBiquadFilter();n.buffer=nz;f.type='highpass';f.frequency.value=7500;n.connect(f);f.connect(g);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0005,t+.11);n.start(t);n.stop(t+.12);return}
+const q=440*Math.pow(2,(m-69)/12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.006);g.gain.exponentialRampToValueAtTime(.0004,t+1.5);
+[[1,1],[2,.28],[4.02,.12]].forEach(([k,a])=>{const o=ac.createOscillator(),h=ac.createGain();o.frequency.value=q*k;h.gain.value=a;o.connect(h);h.connect(g);o.start(t);o.stop(t+1.55)})};
+const sched=()=>{while(1){const [b,m,v]=EV[ei],t=t0+b*BT;if(t>ac.currentTime+.6)return;if(t>ac.currentTime-.02)note(Math.max(t,ac.currentTime),m,v);if(++ei>=EV.length){ei=0;t0+=LEN*BT}}};
+const vol=()=>{if(ac){mg.gain.cancelScheduledValues(ac.currentTime);mg.gain.setTargetAtTime(on&&!mute?.8:0,ac.currentTime,.12)}};
+const music=()=>{try{if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=new A();mg=ac.createGain();mg.gain.value=0;const cp=ac.createDynamicsCompressor();mg.connect(cp);cp.connect(ac.destination);bus=ac.createGain();bus.connect(mg);
+const sr=ac.sampleRate,ir=ac.createBuffer(2,sr*1.6|0,sr);for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<d.length;i++)d[i]=(R()*2-1)*Math.pow(1-i/d.length,3)}
+const cv=ac.createConvolver(),wet=ac.createGain();cv.buffer=ir;wet.gain.value=.3;bus.connect(cv);cv.connect(wet);wet.connect(mg);
+nz=ac.createBuffer(1,sr*.12|0,sr);const d=nz.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=R()*2-1}
+clearInterval(tmr);if(on){ac.resume();ei=0;t0=ac.currentTime+.25;sched();tmr=setInterval(sched,150)}vol()}catch(e){console.warn(e)}};
+document.addEventListener('visibilitychange',()=>{if(ac&&on){document.hidden?ac.suspend():ac.resume()}});
+const snd=document.getElementById('snd');snd.addEventListener('click',()=>{mute=!mute;snd.setAttribute('aria-pressed',mute);vol()});
+const sw=document.getElementById('sw');sw.addEventListener('click',()=>{on=!on;snd.hidden=!on;music();sw.setAttribute('aria-pressed',on);if(calm){k=on?1:0;frame(0)}else if(on)for(let i=0;i<6;i++)setTimeout(boom,300+i*260)});
+const frame=dt=>{tm+=dt;if(!dn){vy*=Math.pow(.05,dt);ry+=vy+dt*.22;}
+G.rotation.y=ry;S.rotation.x=rx;star.rotation.y=tm*1.2;sg.material.opacity=.6+.25*Math.sin(tm*3);
+tw.forEach((g,i)=>{g.material.opacity=.35+.6*Math.abs(Math.sin(tm*1.7+i*1.3))});
+k+=((on?1:0)-k)*Math.min(1,dt*2.6);r.toneMappingExposure=.5+.68*k;sun.intensity=.9+1.3*k;pl.intensity=2*k;star.material.emissiveIntensity=.9*k;sg.material.opacity*=k;
+tw.forEach((g,i)=>g.material.opacity*=Math.max(0,Math.min(1,k*2.2-i/46*1.1)));HS.forEach(g=>g.material.opacity=.5*k);BM.forEach(b=>b.m.color.copy(b.c).multiplyScalar(.07+.93*k));
+const a=-tm*.55+1.1,bob=i=>Math.sin(tm*2.4+i)*.07;place(team,a,bob(0));deer.forEach((d,i)=>{place(d,a-.3-(2-i)*.2,bob(i+1));d.L.forEach((l,j)=>l.rotation.z=Math.sin(tm*9+i+(j%3?PI:0))*.55)});
+if(dt){const q=team.getWorldPosition(new T.Vector3());for(let i=0;i<2;i++)emit(q.x+(R()-.5)*.3,q.y-.15,q.z+(R()-.5)*.3,(R()-.5)*.3,-.1,(R()-.5)*.3,FC[0],.9)}
+IN.forEach((p,i)=>{p.x+=(p.a+Math.sin(tm+i)*.08)*dt;p.y+=(p.b-p.v)*dt;p.z+=(p.c+Math.cos(tm+i)*.08)*dt;const f=Math.pow(.2,dt);p.a*=f;p.b*=f;p.c*=f;const m=Math.hypot(p.x,p.y,p.z);if(m>2.35){const k=2.3/m;p.x*=k;p.z*=k;p.y*=k}if(p.y<-.95){const g=R()*PI*2,q=R()*1.5;p.x=Math.cos(g)*q;p.z=Math.sin(g)*q;p.y=1.7}inn.p.setXYZ(i,p.x,p.y,p.z)});inn.p.needsUpdate=true;
+OU.forEach((p,i)=>{p.y-=p.v*dt;if(p.y<-10)p.y=10;out.p.setXYZ(i,p.x+Math.sin(tm*.7+p.w)*.5,p.y,p.z)});out.p.needsUpdate=true;
+FP.forEach((p,i)=>{if(p.l>0){p.l-=dt*.62;const f=Math.pow(.35,dt);p.a*=f;p.b=p.b*f-.7*dt;p.c*=f;p.x+=p.a*dt;p.y+=p.b*dt;p.z+=p.c*dt}const l=Math.max(0,p.l);fw.p.setXYZ(i,p.x,l?p.y:-99,p.z);fw.c.setXYZ(i,p.k.r*l*1.6,p.k.g*l*1.6,p.k.b*l*1.6)});fw.p.needsUpdate=fw.c.needsUpdate=true;
+r.render(S,cam)};
+if(calm){frame(0);addEventListener('resize',()=>frame(0))}
+else{let last=performance.now();const loop=n=>{const dt=Math.min(.05,(n-last)/1000);last=n;frame(Math.max(dt,0));requestAnimationFrame(loop)};requestAnimationFrame(loop);
+setInterval(()=>{if(on&&!document.hidden)boom()},1900)}
+}</script>
+</body></html>
